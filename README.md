@@ -1,5 +1,15 @@
 # PSLink AutoAudioSwitcher
 
+> [!IMPORTANT]
+> **This switcher is obsolete on the tested Windows 11 setup with PS Link PC Driver 2.01.**
+> With the script inactive and the `054C:0ECC` USB adapter (firmware `0206`) plugged in, Windows switched to the PULSE Elite when it connected and back to the speakers when it powered off.
+>
+> Before installing this script, try [Sony’s PC driver 2.01](https://www.playstation.com/en-us/support/hardware/playstation-link-pc-driver/) (Windows driver version `2.0.1.322`). If you already use the switcher, disable `PSLink AutoAudioSwitcher` in Windows Task Scheduler and stop any running instance. Turn the headset off and on. If audio switches both ways, leave the task disabled.
+>
+> The script relies on the `COL04` HID interface, which was missing on the updated adapter. The instructions below are for older setups that still expose that interface.
+
+## Legacy setup
+
 Automatic Windows playback-device switching for a **Sony PULSE Elite** connected with a **PlayStation Link USB adapter**.
 
 Turn the headset **on** and Windows selects *PlayStation Link Adapter*. Turn it **off** and Windows switches back to your chosen default speakers. The USB dongle can remain plugged in. No Bluetooth fallback, replacement USB driver, or third-party audio switcher is required.
